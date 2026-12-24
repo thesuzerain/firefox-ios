@@ -45,7 +45,7 @@ class MockMozAdsClient: MozAdsClient, @unchecked Sendable {
     }
 
     override func requestSpocAds(
-        mozAdRequests: [MozAdsPlacementRequestWithCount],
+        mozAdRequests: [MozAdsPlacementRequest],
         options: MozAdsRequestOptions?
     ) throws -> [String: [MozAdsSpoc]] {
         return [:]
